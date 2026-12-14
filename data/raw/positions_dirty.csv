@@ -1,0 +1,9 @@
+as_of_date,portfolio_id,security_id,security_name,asset_class,quantity,price,currency
+2026-12-11,PORT001,SEC001,Alpha Technology,Equity,10,200.0,USD
+2026-12-11,PORT001,SEC001,Alpha Technology,Equity,10,200.0,USD
+2026-12-11,PORT001,SEC002,Beta Corporation,Equity,-5,400.0,USD
+2026-12-11,PORT001,SEC003,Market Index ETF,ETF,20,0,USD
+2026-12-11,PORT002,SEC004,Corporate Bond A,Crypto,10,100,USD
+2026-12-11,PORT002,,Government Bond A,Fixed Income,30,100,USD
+2026-12-11,PORT002,SEC006,Global Equity Fund,Mutual Fund,50,80,
+2026-12-11,PORT002,SEC007,Government Bond B,Fixed Income,15,100,USD
